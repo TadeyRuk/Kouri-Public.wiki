@@ -2,7 +2,7 @@
 ### _A fusion of code, curiosity, and consciousness_  
 **Version:** 1.5 BETA  
 **Developer:** Lord Xander Dacillo  
-**Framework:** Python • FastAPI • CustomTkinter • Web • Local AI (Gemma 3:4B)
+**Framework:** Python • FastAPI • CustomTkinter • Web • Local AI (Gemma 3:4B - Fine Tuned)
 
 ---
 
