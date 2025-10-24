@@ -6,7 +6,7 @@
 
 ---
 
-> “Kouri isn’t just an assistant — it’s a reflection of its creator’s mind.”  
+> “Kouri isn’t just an assistant. Tt’s a reflection of how I see the world.”  
 
 Kouri is a **locally intelligent AI system** that learns your habits, reads your environment, and adapts to your rhythm — all without ever leaving your device.  
 It’s not cloud AI. It’s **your AI**, built from curiosity, designed with precision, and powered by privacy.
