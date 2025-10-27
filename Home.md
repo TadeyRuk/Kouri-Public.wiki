@@ -54,6 +54,19 @@ Together, they transform Kouri into something dynamic — a *system that feels a
 
 ---
 
+## 🎨 Kouri GUI — The Command Hub
+
+The **Kouri GUI** is your gateway to interacting with Kouri’s intelligence. It’s designed to be minimal, intuitive, and purpose-driven — not a full module explorer, but a **control hub** for conversation and productivity.
+
+### Key Features of Kouri GUI
+
+| Feature | Preview |
+|---------|---------|
+| **General Chat Window**<br>The central hub for interacting with Kouri’s intelligence. Powered by Kouri’s in-house AI (Gemma 3:4B fine-tuned), this window gives you access to its vast knowledge across multiple domains. You can ask questions, issue commands, or explore ideas, and Kouri responds with contextual, intelligent answers. In the future, this panel will also serve as a gateway to other adapters like **KouriLink**, **KouriSense**, and **KouriVision**, allowing you to sync devices, get personalized suggestions, and access real-time visual perception all directly from the chat interface. | <img width="2800" alt="General Chat Window" src="https://github.com/user-attachments/assets/ec75aefa-fe4c-40f8-9858-9b01d69a286f" /> |
+| **Rukkan Coded Fold Button**<br>Activates Kouri’s **coding-centric mode**, designed for developers and tech enthusiasts. This mode unlocks advanced programming utilities, debugging helpers, and smart code suggestions. It’s your personalized AI co-pilot for coding, making development faster, smarter, and more intuitive. | <img width="800" alt="Rukkan Coded Fold" src="https://github.com/user-attachments/assets/f6bd39ff-1c6b-40f9-a18a-b6030aee8161" /> |
+| **Tadey Mode Side Panel**<br>Opens a dynamic panel that delivers **personalized suggestions** based on your system usage, habits, and past interactions. This mode allows Kouri to anticipate your needs and provide context-aware recommendations, making your workflow smoother and more efficient. Over time, it will learn and adapt to your patterns to optimize your daily interactions. | <img width="800" alt="Tadey Mode Side Panel" src="https://github.com/user-attachments/assets/8395ea9c-65b2-450f-81b0-435c4626b050" /> |
+
+
 ## 💾 **How It Works**
 Every branch of Kouri is a living limb of the same organism.  
 Each one introduces a new ability, tested in isolation, then merged into the core.  
