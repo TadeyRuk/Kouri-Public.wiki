@@ -56,7 +56,7 @@ Together, they transform Kouri into something dynamic — a *system that feels a
 
 ## 🎨 Kouri GUI — The Command Hub
 
-The **Kouri GUI** is your gateway to interacting with Kouri’s intelligence. It’s designed to be minimal, intuitive, and purpose-driven — not a full module explorer, but a **control hub** for conversation and productivity.
+The **Kouri GUI** is your gateway to interacting with Kouri’s intelligence. It’s designed to be minimal, intuitive, and purpose-driven not a full module explorer, but a **control hub** for conversation and productivity.
 
 ### Key Features of Kouri GUI
 
@@ -70,7 +70,7 @@ The **Kouri GUI** is your gateway to interacting with Kouri’s intelligence. It
 ## 💾 **How It Works**
 Every branch of Kouri is a living limb of the same organism.  
 Each one introduces a new ability, tested in isolation, then merged into the core.  
-This modular growth mirrors how *intelligence evolves* — piece by piece, experiment by experiment.
+This modular growth mirrors how *intelligence evolves* piece by piece, experiment by experiment.
 
 ```mermaid
 graph TD
