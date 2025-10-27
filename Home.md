@@ -66,7 +66,7 @@ The **Kouri GUI** is your gateway to interacting with Kouri’s intelligence. It
 | **Rukkan Coded Fold Button**<br>Activates Kouri’s **coding-centric mode**, designed for developers and tech enthusiasts. This mode unlocks advanced programming utilities, debugging helpers, and smart code suggestions. It’s your personalized AI co-pilot for coding, making development faster, smarter, and more intuitive. | <img width="800" alt="Rukkan Coded Fold" src="https://github.com/user-attachments/assets/f6bd39ff-1c6b-40f9-a18a-b6030aee8161" /> |
 | **Tadey Mode Side Panel**<br>Opens a dynamic panel that delivers **personalized suggestions** based on your system usage, habits, and past interactions. This mode allows Kouri to anticipate your needs and provide context-aware recommendations, making your workflow smoother and more efficient. Over time, it will learn and adapt to your patterns to optimize your daily interactions. | <img width="800" alt="Tadey Mode Side Panel" src="https://github.com/user-attachments/assets/8395ea9c-65b2-450f-81b0-435c4626b050" /> |
 
-
+---
 ## 💾 **How It Works**
 Every branch of Kouri is a living limb of the same organism.  
 Each one introduces a new ability, tested in isolation, then merged into the core.  
